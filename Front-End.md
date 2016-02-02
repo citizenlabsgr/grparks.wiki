@@ -1,0 +1,1 @@
+The front end of the grparks project consists of some html, css to style it, and javascript to populate it.
